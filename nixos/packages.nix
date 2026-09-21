@@ -7,6 +7,7 @@
     "claude-code"
     "discord"
     "discord-unwrapped"
+    "google-chrome"
     "nvidia-kernel-modules"
     "nvidia-persistenced"
     "nvidia-settings"
@@ -24,6 +25,7 @@
     claude-code
     entr
     git
+    google-chrome
     kdePackages.polkit-kde-agent-1
     libproxy
     llama-cpp

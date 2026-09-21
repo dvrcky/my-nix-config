@@ -43,6 +43,12 @@ in
           detour = "proxy";
         }
       ];
+      rules = [
+        {
+          domain_suffix = [ ".ru" ];
+          server = "dns-direct";
+        }
+      ];
       final = "dns-proxy";
     };
 
@@ -110,6 +116,10 @@ in
         }
         {
           ip_is_private = true;
+          outbound = "direct";
+        }
+        {
+          domain_suffix = [ ".ru" ];
           outbound = "direct";
         }
         {

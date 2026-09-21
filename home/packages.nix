@@ -2,7 +2,7 @@
 
 {
   home.packages = with pkgs; [
-    vscodium
+    dosbox-x
     awww
     brightnessctl
     clang
@@ -25,6 +25,5 @@
     unzip
     wget
     zathura
-
   ];
 }

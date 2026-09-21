@@ -6,6 +6,13 @@
 	];
 	programs.nixvim = {
 		enable = true;
+		extraConfigLua = ''
+		  vim.filetype.add({
+		    extension = {
+		      asm = "tasm",
+		    },
+		  })
+		'';
                 opts = {
                   relativenumber = true;
                   tabstop = 4;
