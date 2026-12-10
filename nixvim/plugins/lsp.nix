@@ -31,6 +31,7 @@
         quick_lint_js.enable = true;
         clangd.enable = true;
         cmake.enable = true;
+        omnisharp.enable = true;
         rust_analyzer = {
           enable = true;
           installRustc = false;

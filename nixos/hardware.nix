@@ -7,7 +7,10 @@
     amneziawg
   ];
 
-  networking.networkmanager.enable = true;
+  networking.networkmanager = {
+    enable = true;
+    settings.device."wifi.scan-rand-mac-address" = false;
+  };
   services.printing.enable = true;
   services.libinput.enable = true;
 

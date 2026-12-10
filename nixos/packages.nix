@@ -28,7 +28,6 @@
     google-chrome
     kdePackages.polkit-kde-agent-1
     libproxy
-    llama-cpp
     man-db
     man-pages
     man-pages-posix
@@ -42,6 +41,7 @@
     typst
     uv
     vim
+    wl-clipboard
     xauth
     xinit
     xrandr

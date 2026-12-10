@@ -2,6 +2,7 @@
 
 {
   home.packages = with pkgs; [
+    ollama
     dosbox-x
     awww
     brightnessctl

@@ -1,11 +1,16 @@
 {
+	lib,
+	...
+}:
 
+{
 	imports = [
 		./plugins/plugins.nix
 		./keymaps.nix
 	];
 	programs.nixvim = {
 		enable = true;
+		nixpkgs.config.allowUnfreePredicate = pkg: builtins.elem (lib.getName pkg) [ "presence.nvim" ];
 		extraConfigLua = ''
 		  vim.filetype.add({
 		    extension = {
@@ -14,6 +19,7 @@
 		  })
 		'';
                 opts = {
+                  clipboard = "unnamedplus";
                   relativenumber = true;
                   tabstop = 4;
                   shiftwidth=4;

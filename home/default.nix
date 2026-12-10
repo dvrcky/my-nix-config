@@ -5,6 +5,7 @@
     ./cursor.nix
     ./git.nix
     ./packages.nix
+    ./programs/hyprlock.nix
     ./programs/kitty.nix
     ./programs/rofi.nix
     ./programs/tmux.nix

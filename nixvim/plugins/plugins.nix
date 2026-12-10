@@ -18,5 +18,6 @@
     ./mini.nix
     ./multicursors.nix
     ./tiny-git.nix
+    ./presence.nix
   ];
 }
