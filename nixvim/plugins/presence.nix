@@ -9,7 +9,6 @@
       file_explorer_text = "Browsing %s";
       reading_text = "Reading %s";
       workspace_text = "Working on %s";
-      line_number_text = "Line %s of %s";
       enable_line_number = true;
     };
   };
