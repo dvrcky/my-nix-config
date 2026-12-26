@@ -1,3 +1,5 @@
+{ config, ... }:
+
 {
   programs.zsh = {
     enable = true;
@@ -11,8 +13,7 @@
     shellGlobalAliases = {
       nv = "nvim";
       ls = "lsd";
-      rebuild = "sudo nixos-rebuild switch --flake /home/dvrcky/.config/nix/my-nix-config#dvrcky";
+      rebuild = "sudo nixos-rebuild switch --flake ${config.home.homeDirectory}/.config/nix/my-nix-config#dvrcky";
     };
-
   };
 }
