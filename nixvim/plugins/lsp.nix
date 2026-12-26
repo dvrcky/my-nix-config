@@ -18,7 +18,6 @@
           path = "[path]";
           luasnip = "[snip]";
           buffer = "[buffer]";
-          neorg = "[neorg]";
           cmp_tabby = "[Tabby]";
         };
       };
@@ -43,26 +42,31 @@
   };
 
   programs.nixvim.extraConfigLua = ''
-    local _border = "rounded"
+    local border = "rounded"
 
-    vim.lsp.handlers["textDocument/hover"] = vim.lsp.with(
-      vim.lsp.handlers.hover, {
-        border = _border
-      }
-    )
+    vim.lsp.config("*", {
+      handlers = {
+        ["textDocument/hover"] = function(err, result, ctx, config)
+          return vim.lsp.handlers.hover(
+            err,
+            result,
+            ctx,
+            vim.tbl_extend("force", config or {}, { border = border })
+          )
+        end,
+        ["textDocument/signatureHelp"] = function(err, result, ctx, config)
+          return vim.lsp.handlers.signature_help(
+            err,
+            result,
+            ctx,
+            vim.tbl_extend("force", config or {}, { border = border })
+          )
+        end,
+      },
+    })
 
-    vim.lsp.handlers["textDocument/signatureHelp"] = vim.lsp.with(
-      vim.lsp.handlers.signature_help, {
-        border = _border
-      }
-    )
-
-    vim.diagnostic.config{
-      float={border=_border}
-    };
-
-    require('lspconfig.ui.windows').default_options = {
-      border = _border
-    }
+    vim.diagnostic.config({
+      float = { border = border },
+    })
   '';
 }
