@@ -27,15 +27,17 @@ in
         ignore_empty_input = true;
       };
 
-      background = [{
-        monitor = "";
-        path = "${styles}/Style-7/hyprlock.png";
-        blur_passes = 0;
-        contrast = 0.8916;
-        brightness = 0.8172;
-        vibrancy = 0.1696;
-        vibrancy_darkness = 0.0;
-      }];
+      background = [
+        {
+          monitor = "";
+          path = "${styles}/Style-7/hyprlock.png";
+          blur_passes = 0;
+          contrast = 0.8916;
+          brightness = 0.8172;
+          vibrancy = 0.1696;
+          vibrancy_darkness = 0.0;
+        }
+      ];
 
       label = [
         {
@@ -90,24 +92,26 @@ in
         }
       ];
 
-      input-field = [{
-        monitor = "";
-        size = "300, 60";
-        outline_thickness = 2;
-        dots_size = 0.2;
-        dots_spacing = 0.2;
-        dots_center = true;
-        outer_color = "rgba(0, 0, 0, 0)";
-        inner_color = "rgba(255, 255, 255, 0.1)";
-        font_color = "rgb(200, 200, 200)";
-        fade_on_empty = false;
-        font_family = "SF Pro Display Bold";
-        placeholder_text = "<i>Enter Pass</i>";
-        hide_input = false;
-        position = "0, -290";
-        halign = "center";
-        valign = "center";
-      }];
+      input-field = [
+        {
+          monitor = "";
+          size = "300, 60";
+          outline_thickness = 2;
+          dots_size = 0.2;
+          dots_spacing = 0.2;
+          dots_center = true;
+          outer_color = "rgba(0, 0, 0, 0)";
+          inner_color = "rgba(255, 255, 255, 0.1)";
+          font_color = "rgb(200, 200, 200)";
+          fade_on_empty = false;
+          font_family = "SF Pro Display Bold";
+          placeholder_text = "<i>Enter Pass</i>";
+          hide_input = false;
+          position = "0, -290";
+          halign = "center";
+          valign = "center";
+        }
+      ];
     };
   };
 

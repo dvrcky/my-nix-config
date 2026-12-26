@@ -3,15 +3,15 @@
     enable = true;
 
     modules = {
-      align = {};
-      clue = {};
-      cursorword = {};
-      doc = {};
-      extra = {};
-      indentscope = {};
-      trailspace = {};
-      misc = {};
-      surround = {};
+      align = { };
+      clue = { };
+      cursorword = { };
+      doc = { };
+      extra = { };
+      indentscope = { };
+      trailspace = { };
+      misc = { };
+      surround = { };
     };
   };
 }

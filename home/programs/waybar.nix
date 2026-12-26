@@ -14,7 +14,11 @@
       margin-bottom = 2;
       height = 10;
 
-      modules-left = [ "group/left1" "group/left2" "group/left3" ];
+      modules-left = [
+        "group/left1"
+        "group/left2"
+        "group/left3"
+      ];
       modules-center = [ "niri/workspaces" ];
       modules-right = [
         "group/tray-expander"
@@ -30,7 +34,11 @@
 
       "group/left1" = {
         orientation = "inherit";
-        modules = [ "custom/launcher" "clock" "idle_inhibitor" ];
+        modules = [
+          "custom/launcher"
+          "clock"
+          "idle_inhibitor"
+        ];
       };
       "group/left2" = {
         orientation = "inherit";
@@ -78,7 +86,10 @@
           transition-duration = 600;
           children-class = "tray-group-item";
         };
-        modules = [ "custom/expand-icon" "tray" ];
+        modules = [
+          "custom/expand-icon"
+          "tray"
+        ];
       };
       "custom/expand-icon" = {
         format = "  ";
@@ -91,7 +102,12 @@
       backlight = {
         format = "{icon}";
         tooltip-format = "{percent}%";
-        format-icons = [ "󰃞" "󰃟" "󰃝" "󰃠" ];
+        format-icons = [
+          "󰃞"
+          "󰃟"
+          "󰃝"
+          "󰃠"
+        ];
         on-scroll-up = "${pkgs.brightnessctl}/bin/brightnessctl set +5%";
         on-scroll-down = "${pkgs.brightnessctl}/bin/brightnessctl set 5%-";
       };
@@ -129,7 +145,13 @@
         format-wifi = "{icon}";
         format-ethernet = "󰈀";
         format-disconnected = "󰤮";
-        format-icons = [ "󰤯" "󰤟" "󰤢" "󰤥" "󰤨" ];
+        format-icons = [
+          "󰤯"
+          "󰤟"
+          "󰤢"
+          "󰤥"
+          "󰤨"
+        ];
         tooltip-format-wifi = "{essid} ({frequency} GHz)\nDown: {bandwidthDownBytes}  Up: {bandwidthUpBytes}";
         tooltip-format-ethernet = "Down: {bandwidthDownBytes}  Up: {bandwidthUpBytes}";
         tooltip-format-disconnected = "Disconnected";
@@ -152,8 +174,30 @@
         format-plugged = " {capacity}%";
         format-full = "󰂅 {capacity}%";
         format-icons = {
-          charging = [ "󰢜" "󰂆" "󰂇" "󰂈" "󰢝" "󰂉" "󰢞" "󰂊" "󰂋" "󰂅" ];
-          default = [ "󰁺" "󰁻" "󰁼" "󰁽" "󰁾" "󰁿" "󰂀" "󰂁" "󰂂" "󰁹" ];
+          charging = [
+            "󰢜"
+            "󰂆"
+            "󰂇"
+            "󰂈"
+            "󰢝"
+            "󰂉"
+            "󰢞"
+            "󰂊"
+            "󰂋"
+            "󰂅"
+          ];
+          default = [
+            "󰁺"
+            "󰁻"
+            "󰁼"
+            "󰁽"
+            "󰁾"
+            "󰁿"
+            "󰂀"
+            "󰂁"
+            "󰂂"
+            "󰁹"
+          ];
         };
         tooltip-format-discharging = "{timeTo}";
         tooltip-format-charging = "{timeTo}";
@@ -171,7 +215,11 @@
         player-icons.default = "";
         player-icons.mpv = "";
         status-icons.paused = "";
-        ignored-players = [ "firefox" "chromium" "brave" ];
+        ignored-players = [
+          "firefox"
+          "chromium"
+          "brave"
+        ];
       };
     };
     style = ''
