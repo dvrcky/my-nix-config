@@ -11,7 +11,6 @@
     ./toggleterm.nix
     ./lsp.nix
     ./transparent.nix
-    # ./barbar.nix
     ./nix.nix
     ./cmp.nix
     ./autoclose.nix
@@ -19,5 +18,6 @@
     ./multicursors.nix
     ./tiny-git.nix
     ./presence.nix
+    ./typst-preview.nix
   ];
 }
