@@ -1,4 +1,4 @@
-{ inputs, ... }:
+{ ... }:
 
 {
   imports = [
@@ -7,9 +7,9 @@
     ./hardware.nix
     ./nix.nix
     ./packages.nix
-    ./sing-box.nix
+    ./power.nix
     ./users.nix
-    ./nixvim.nix
+    ../nixvim/nixvim.nix
   ];
 
   networking.hostName = "navi";
