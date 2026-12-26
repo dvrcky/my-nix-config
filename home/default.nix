@@ -1,4 +1,4 @@
-{ ... }:
+{ config, ... }:
 
 {
   imports = [
@@ -7,6 +7,7 @@
     ./packages.nix
     ./programs/hyprlock.nix
     ./programs/kitty.nix
+    ./programs/niri.nix
     ./programs/rofi.nix
     ./programs/tmux.nix
     ./programs/waybar.nix
@@ -18,7 +19,7 @@
     username = "dvrcky";
     homeDirectory = "/home/dvrcky";
     stateVersion = "26.05";
-    sessionPath = [ "$HOME/.cargo/bin" ];
+    sessionPath = [ "${config.home.homeDirectory}/.cargo/bin" ];
   };
 
   services.swaync = {
@@ -35,7 +36,11 @@
       timeout-low = 5;
       timeout-critical = 5;
       transition-time = 250;
-      widgets = [ "title" "dnd" "notifications" ];
+      widgets = [
+        "title"
+        "dnd"
+        "notifications"
+      ];
     };
     style = ''
       * {
