@@ -46,3 +46,7 @@ nixvim/         Neovim, plugins and keymaps
 
 The hardware module contains machine-specific settings, including filesystem
 UUIDs and NVIDIA configuration, so this repository is intended for this host.
+
+<img width="1919" height="1080" alt="image" src="https://github.com/user-attachments/assets/d731f8fe-cc0e-4e3a-a28e-0b8de0840c90" />
+<img width="1916" height="1080" alt="image" src="https://github.com/user-attachments/assets/50b022f1-df4f-415b-807b-777c7616aea7" />
+
