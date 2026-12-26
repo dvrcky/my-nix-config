@@ -54,7 +54,6 @@ layout {
 }
 spawn-at-startup "awww-daemon"
 spawn-at-startup "awww" "img" "/home/dvrcky/Pictures/wall.png"
-spawn-at-startup "waybar"
 prefer-no-csd
 screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
 window-rule {
@@ -191,3 +190,10 @@ binds {
     Ctrl+Alt+Delete { quit; }
     Mod+Shift+P { power-off-monitors; }
 }
+
+include optional=true "dms/colors.kdl"
+include optional=true "dms/layout.kdl"
+include optional=true "dms/alttab.kdl"
+include optional=true "dms/animations.kdl"
+include optional=true "dms/windowrules.kdl"
+include optional=true "dms/wpblur.kdl"

@@ -5,6 +5,7 @@
     enable = true;
     package = pkgs.niri;
   };
+  programs.dux-shell.enable = true;
   programs.hyprlock.enable = true;
 
   environment.sessionVariables = {
