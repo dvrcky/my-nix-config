@@ -5,8 +5,6 @@
     enable = true;
     package = pkgs.niri;
   };
-
-  programs.zen-browser.enable = true;
   programs.hyprlock.enable = true;
 
   environment.sessionVariables = {
@@ -22,7 +20,10 @@
       xdg-desktop-portal-gtk
     ];
     config.niri = {
-      default = [ "gnome" "gtk" ];
+      default = [
+        "gnome"
+        "gtk"
+      ];
       "org.freedesktop.impl.portal.FileChooser" = [ "gtk" ];
       "org.freedesktop.impl.portal.ScreenCast" = [ "gnome" ];
     };
@@ -30,5 +31,4 @@
 
   security.polkit.enable = true;
   services.gnome.gnome-keyring.enable = true;
-
 }
