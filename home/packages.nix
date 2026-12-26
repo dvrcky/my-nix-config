@@ -11,7 +11,6 @@
     curl
     dconf
     discord
-    feh
     gdb
     gf
     gnumake
@@ -19,12 +18,12 @@
     libreoffice
     lsd
     obsidian
+    playerctl
     qbittorrent
     ranger
     rustc
     rustup
     unzip
     wget
-    zathura
   ];
 }
