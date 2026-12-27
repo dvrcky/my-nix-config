@@ -9,6 +9,7 @@
     ./packages.nix
     ./power.nix
     ./users.nix
+    ./zapret.nix
     ../nixvim/nixvim.nix
   ];
 

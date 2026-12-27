@@ -12,6 +12,7 @@
     ./programs/tmux.nix
     ./programs/zathura.nix
     ./programs/zsh.nix
+    ./tg-ws-proxy.nix
   ];
 
   home = {
