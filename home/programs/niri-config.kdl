@@ -61,8 +61,16 @@ window-rule {
     default-column-width {}
 }
 window-rule {
-    match app-id=r#"firefox$"# title="^Picture-in-Picture$"
+    match app-id=r#"^(firefox|zen)$"# title="^Picture-in-Picture$"
     open-floating true
+}
+window-rule {
+    match app-id=r#"^(pavucontrol|org\.pavucontrol|nm-connection-editor|blueman-manager|org\.gnome\.Calculator|kdeconnect\.app)$"#
+    open-floating true
+}
+window-rule {
+    match app-id=r#"^kitty$"#
+    opacity 0.95
 }
 binds {
     Mod+Shift+Slash { show-hotkey-overlay; }
