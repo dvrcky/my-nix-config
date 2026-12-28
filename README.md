@@ -30,10 +30,13 @@ The Niri configuration is managed by Home Manager from
 `~/.config/niri/config.kdl` is backed up because `home-manager` uses the
 `backup` extension.
 
-Screen locking uses Hyprlock and Hypridle. Hypridle is started as a user
-service for `graphical-session.target`: it locks after 5 minutes and powers
-off monitors after 10 minutes. Activity powers the monitors back on. Niri
-binds `Mod+Alt+L` to Hyprlock.
+The system boots into Dux Greeter, a Quickshell-based login screen running
+on Niri, and starts Niri after authentication.
+
+Screen locking is provided by Dux Shell's Quickshell lock screen. DMS locks
+after 5 minutes and powers off monitors after 10 minutes on both AC and
+battery, locks before suspend, and integrates with `loginctl`. Niri binds
+`Mod+Alt+L` to the DMS lock screen.
 
 ## Layout
 
@@ -42,6 +45,7 @@ flake.nix       Flake inputs and system entry point
 nixos/          System-wide NixOS modules
 home/           Home Manager modules
 nixvim/         Neovim, plugins and keymaps
+pkgs/           Locally packaged applications and plugins
 ```
 
 The hardware module contains machine-specific settings, including filesystem
