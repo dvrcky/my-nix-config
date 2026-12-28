@@ -27,6 +27,7 @@
 
   outputs =
     {
+      self,
       nixpkgs,
       home-manager,
       niri,
@@ -34,8 +35,20 @@
       nixvim,
       ...
     }:
+    let
+      pkgs = nixpkgs.legacyPackages.x86_64-linux;
+    in
     {
-      formatter.x86_64-linux = nixpkgs.legacyPackages.x86_64-linux.nixfmt-tree;
+      formatter.x86_64-linux = pkgs.nixfmt-tree;
+
+      devShells.x86_64-linux.default = pkgs.mkShell {
+        packages = with pkgs; [
+          nixd
+          nixfmt-tree
+        ];
+      };
+
+      checks.x86_64-linux.dvrcky = self.nixosConfigurations.dvrcky.config.system.build.toplevel;
 
       nixosConfigurations.dvrcky = nixpkgs.lib.nixosSystem {
         modules = [
