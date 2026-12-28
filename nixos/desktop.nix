@@ -1,12 +1,25 @@
 { pkgs, ... }:
 
+let
+  dmsLockPolicy = builtins.toJSON {
+    acLockTimeout = 300;
+    batteryLockTimeout = 300;
+    acMonitorTimeout = 600;
+    batteryMonitorTimeout = 600;
+    lockBeforeSuspend = true;
+    loginctlLockIntegration = true;
+  };
+in
 {
   programs.niri = {
     enable = true;
     package = pkgs.niri;
   };
   programs.dux-shell.enable = true;
-  programs.hyprlock.enable = true;
+
+  systemd.user.services.dms.environment = {
+    DMS_POLICY_LOCK_SETTINGS = dmsLockPolicy;
+  };
 
   environment.sessionVariables = {
     NIXOS_OZONE_WL = "1";

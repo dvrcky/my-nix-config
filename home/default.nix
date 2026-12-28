@@ -8,7 +8,6 @@
     ./programs/bat.nix
     ./programs/btop.nix
     ./programs/fzf.nix
-    ./programs/hyprlock.nix
     ./programs/kitty.nix
     ./programs/niri.nix
     ./programs/rofi.nix
