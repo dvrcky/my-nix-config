@@ -29,6 +29,11 @@
       tabstop = 4;
       shiftwidth = 4;
       laststatus = 3;
+      termguicolors = true;
+      undofile = true;
+      ignorecase = true;
+      smartcase = true;
+      splitright = true;
     };
 
     colorschemes.catppuccin.enable = true;

@@ -37,6 +37,7 @@
           installCargo = false;
         };
         pyright.enable = true;
+        nixd.enable = true;
       };
     };
   };
