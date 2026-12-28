@@ -1,5 +1,9 @@
-{ pkgs, ... }:
+{ config, pkgs, ... }:
 
+let
+  userHome = config.users.users.dvrcky.home;
+  zapretDir = "${userHome}/zapret-discord-youtube-linux";
+in
 {
   systemd.services.zapret-discord-youtube = {
     description = "zapret-discord-youtube";
@@ -19,9 +23,9 @@
     ];
     serviceConfig = {
       Type = "simple";
-      WorkingDirectory = "/home/dvrcky/zapret-discord-youtube-linux";
-      ExecStart = "${pkgs.bash}/bin/bash /home/dvrcky/zapret-discord-youtube-linux/main_script.sh -nointeractive";
-      ExecStop = "${pkgs.bash}/bin/bash /home/dvrcky/zapret-discord-youtube-linux/stop_and_clean_nft.sh";
+      WorkingDirectory = zapretDir;
+      ExecStart = "${pkgs.bash}/bin/bash ${zapretDir}/main_script.sh -nointeractive";
+      ExecStop = "${pkgs.bash}/bin/bash ${zapretDir}/stop_and_clean_nft.sh";
       Restart = "on-failure";
       RestartSec = 5;
     };

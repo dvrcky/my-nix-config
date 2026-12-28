@@ -23,15 +23,10 @@
       url = "github:nix-community/nixvim";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-
-    tg-ws-proxy = {
-      url = "path:/home/dvrcky/Projects/git/tg-ws-proxy";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
   };
 
   outputs =
-    inputs@{
+    {
       nixpkgs,
       home-manager,
       niri,
@@ -71,7 +66,6 @@
             home-manager.useGlobalPkgs = true;
             home-manager.useUserPackages = true;
             home-manager.backupFileExtension = "backup";
-            home-manager.extraSpecialArgs = { inherit inputs; };
             home-manager.users.dvrcky = import ./home;
           }
         ];

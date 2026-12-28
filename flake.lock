@@ -159,7 +159,6 @@
         "niri": "niri",
         "nixpkgs": "nixpkgs",
         "nixvim": "nixvim",
-        "tg-ws-proxy": "tg-ws-proxy",
         "zen-browser": "zen-browser"
       }
     },
@@ -178,23 +177,6 @@
         "ref": "future-26.11",
         "repo": "default",
         "type": "github"
-      }
-    },
-    "tg-ws-proxy": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1798412719,
-        "narHash": "sha256-SOQFOerJs6GLhKH8PeRauXGWdxlnAhtthOzDAY6qEzY=",
-        "path": "/home/dvrcky/Projects/git/tg-ws-proxy",
-        "type": "path"
-      },
-      "original": {
-        "path": "/home/dvrcky/Projects/git/tg-ws-proxy",
-        "type": "path"
       }
     },
     "xwayland-satellite-stable": {

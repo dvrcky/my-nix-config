@@ -1,7 +1,7 @@
-{ pkgs, inputs, ... }:
+{ pkgs, ... }:
 
 let
-  tgWsProxy = inputs.tg-ws-proxy.packages.${pkgs.stdenv.hostPlatform.system}.tg-ws-proxy;
+  tgWsProxy = pkgs.callPackage ../pkgs/tg-ws-proxy.nix { };
 in
 {
   home.packages = [ tgWsProxy ];
