@@ -32,5 +32,6 @@
     jetbrains-mono
     nerd-fonts._0xproto
     nerd-fonts.droid-sans-mono
+    nerd-fonts.jetbrains-mono
   ];
 }
