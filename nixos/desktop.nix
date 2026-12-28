@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ config, pkgs, ... }:
 
 let
   dmsLockPolicy = builtins.toJSON {
@@ -16,6 +16,15 @@ in
     package = pkgs.niri;
   };
   programs.dux-shell.enable = true;
+
+  services.displayManager = {
+    defaultSession = "niri";
+    dux-greeter = {
+      enable = true;
+      compositor.name = "niri";
+      configHome = config.users.users.dvrcky.home;
+    };
+  };
 
   systemd.user.services.dms.environment = {
     DMS_POLICY_LOCK_SETTINGS = dmsLockPolicy;
