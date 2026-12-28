@@ -10,10 +10,11 @@ configuration {
   margin: 0;
   padding: 0;
   spacing: 0;
-  bg: #1a1b26;
-  bg-alt: #232433;
-  fg: #6a6f87;
-  fg-alt: #a9b1d6;
+  bg: #1e1e2e;
+  bg-alt: #313244;
+  fg: #a6adc8;
+  fg-alt: #cdd6f4;
+  accent: #89b4fa;
   background-color: @bg;
   text-color: @fg;
 }
@@ -25,10 +26,10 @@ window {
 
 mainbox { children: [inputbar, listview]; }
 inputbar { background-color: @bg-alt; children: [prompt, entry]; }
-entry { background-color: inherit; padding: 12px 3px; }
-prompt { background-color: inherit; padding: 12px; }
+entry { background-color: inherit; padding: 12px 3px; text-color: @fg-alt; }
+prompt { background-color: inherit; padding: 12px; text-color: @accent; }
 listview { lines: 8; }
 element { children: [element-icon, element-text]; }
 element-icon { padding: 10px 10px; size: 20px; }
 element-text { padding: 10px 0; }
-element-text selected { text-color: @fg-alt; }
+element-text selected { text-color: @accent; }
