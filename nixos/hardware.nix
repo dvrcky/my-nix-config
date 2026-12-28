@@ -2,12 +2,14 @@
 
 {
   boot.loader.systemd-boot.enable = true;
+  boot.loader.systemd-boot.configurationLimit = 10;
   boot.loader.efi.canTouchEfiVariables = true;
   boot.kernelParams = [ "usbcore.autosuspend=120" ];
   boot.extraModulePackages = with config.boot.kernelPackages; [
     amneziawg
   ];
 
+  hardware.enableRedistributableFirmware = true;
   services.xserver.videoDrivers = [ "nvidia" ];
   hardware.graphics.enable = true;
   hardware.nvidia = {
@@ -32,7 +34,10 @@
     settings.device."wifi.scan-rand-mac-address" = false;
   };
   services.printing.enable = true;
+  services.fwupd.enable = true;
+  services.fstrim.enable = true;
   services.libinput.enable = true;
+  zramSwap.enable = true;
 
   services.blueman.enable = true;
   hardware.bluetooth = {
