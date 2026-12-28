@@ -2,28 +2,43 @@
 
 {
   home.packages = with pkgs; [
-    ollama
-    dosbox-x
+    ayugram-desktop
     awww
     brightnessctl
     clang
+    clang-manpages
+    claude-code
     cmake
     curl
     dconf
     discord
+    dosbox-x
+    entr
     gdb
     gf
     gnumake
+    google-chrome
     htop
     libreoffice
     lsd
+    mattermost-desktop
+    ollama
     obsidian
+    opencode
     playerctl
     qbittorrent
+    qemu
     ranger
     rustc
     rustup
+    tree
+    typst
     unzip
+    uv
+    vim
     wget
+    wl-clipboard
+    zen-browser
+    zip
   ];
 }

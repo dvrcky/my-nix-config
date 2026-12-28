@@ -17,30 +17,14 @@
 
   environment.systemPackages = with pkgs; [
     amneziawg-tools
-    ayugram-desktop
     bluez
-    clang-manpages
-    claude-code
-    entr
-    git
-    google-chrome
     kdePackages.polkit-kde-agent-1
     man-db
     man-pages
     man-pages-posix
-    mattermost-desktop
     nftables
-    opencode
-    qemu
-    tree
-    typst
-    uv
-    vim
-    wl-clipboard
     xauth
     xwayland-satellite
-    zen-browser
-    zip
   ];
 
   fonts.packages = with pkgs; [

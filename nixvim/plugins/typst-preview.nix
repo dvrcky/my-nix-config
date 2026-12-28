@@ -14,10 +14,7 @@ in
 {
   programs.nixvim = {
     extraPlugins = [ typst-preview-nvim ];
-    extraPackages = [
-      pkgs.typst
-      pkgs.poppler
-    ];
+    extraPackages = [ pkgs.poppler ];
     extraConfigLua = ''
       require("typst-preview").setup({
         preview = {
