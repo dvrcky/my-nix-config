@@ -28,6 +28,9 @@ in
 
   systemd.user.services.dms.environment = {
     DMS_POLICY_LOCK_SETTINGS = dmsLockPolicy;
+    # VAAPI frame export fails on this GPU (vaExportSurfaceHandle), so let
+    # QtMultimedia use software decoding for lock screen video.
+    QT_FFMPEG_DECODING_HW_DEVICE_TYPES = "";
   };
 
   environment.sessionVariables = {

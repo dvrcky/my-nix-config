@@ -18,6 +18,7 @@
   environment.systemPackages = with pkgs; [
     amneziawg-tools
     bluez
+    ffmpeg-headless
     kdePackages.polkit-kde-agent-1
     man-db
     man-pages
