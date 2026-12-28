@@ -3,7 +3,9 @@
 {
   programs.rofi = {
     enable = true;
-    terminal = "${pkgs.kitty}/bin/kitty";
     theme = ./rofi-theme.rasi;
+    settings = {
+      terminal = "${pkgs.kitty}/bin/kitty";
+    };
   };
 }
